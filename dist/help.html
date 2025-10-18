@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PopCard - 帮助</title>
+    <link rel="stylesheet" href="help.css" />
+  </head>
+  <body>
+    <!-- 标题栏 -->
+    <div class="title-bar" data-tauri-drag-region>
+      <h1 id="help-title" class="title">PopCard - Quick Reference</h1>
+      <div class="title-controls">
+        <button id="lang-btn" class="title-btn lang-btn">中/EN</button>
+        <button id="close-btn" class="title-btn close-btn">✕</button>
+      </div>
+    </div>
+
+    <!-- 内容区域 -->
+    <div class="content-area">
+      <div class="scroll-container" id="scroll-container">
+        <!-- 内容将由 JavaScript 动态生成 -->
+      </div>
+    </div>
+
+    <script type="module" src="help.js"></script>
+  </body>
+</html>

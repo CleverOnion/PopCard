@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PopCard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 顶部控制栏 -->
+    <div class="top-bar">
+      <div class="drag-area"></div>
+      <div class="controls">
+        <button id="lang-btn" class="control-btn lang-btn" title="切换语言">
+          中/EN
+        </button>
+        <span class="separator">│</span>
+        <span id="font-size" class="font-size">20</span>
+        <button id="decrease-font" class="control-btn" title="减小字体">
+          −
+        </button>
+        <button id="increase-font" class="control-btn" title="增大字体">
+          +
+        </button>
+        <span class="separator">│</span>
+        <button id="close-btn" class="control-btn close-btn" title="隐藏">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- 分隔线 -->
+    <div class="separator-line"></div>
+
+    <!-- 文本输入区域 -->
+    <div class="text-container">
+      <textarea
+        id="main-text"
+        class="main-textarea"
+        placeholder="Press F1 for help&#10;&#10;Ctrl+Shift+N → New card&#10;Ctrl + Wheel → Font size&#10;Drag top bar → Move window&#10;Drag edges → Resize"
+        autofocus
+      ></textarea>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

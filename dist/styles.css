@@ -1,0 +1,191 @@
+/* 自定义字体 */
+@font-face {
+  font-family: "JetBrains Maple Mono";
+  src: url("JetBrainsMapleMono-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Google Material Design 风格 */
+:root {
+  --primary-color: #1a73e8;
+  --surface-color: #ffffff;
+  --background-color: #f8f9fa;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --text-hint: #9aa0a6;
+  --border-color: #e8eaed;
+  --selection-bg: #d2e3fc;
+  --error-color: #d93025;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "JetBrains Maple Mono", "JetBrains Mono", "Consolas",
+    "Courier New", monospace;
+  background: var(--surface-color);
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 顶部控制栏 */
+.top-bar {
+  height: 52px;
+  background: var(--surface-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.drag-area {
+  flex: 1;
+  height: 100%;
+  cursor: move;
+  -webkit-app-region: drag;
+  min-width: 200px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 40px;
+  -webkit-app-region: no-drag;
+  position: relative;
+  z-index: 10;
+}
+
+.control-btn {
+  background: var(--surface-color);
+  border: none;
+  color: var(--text-hint);
+  cursor: pointer;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 22px;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-app-region: no-drag;
+  pointer-events: auto;
+}
+
+.lang-btn {
+  font-size: 11px;
+  padding: 6px 10px;
+}
+
+.control-btn:hover {
+  background: var(--background-color);
+  color: var(--primary-color);
+}
+
+.close-btn:hover {
+  background: #fee;
+  color: var(--error-color);
+}
+
+.font-size {
+  color: var(--text-hint);
+  font-size: 13px;
+  min-width: 28px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.separator {
+  color: var(--border-color);
+  font-size: 16px;
+  margin: 0 8px;
+  user-select: none;
+}
+
+/* 分隔线 */
+.separator-line {
+  height: 1px;
+  background: var(--border-color);
+  flex-shrink: 0;
+}
+
+/* 文本容器 */
+.text-container {
+  flex: 1;
+  padding: 1px;
+  background: var(--border-color);
+  overflow: hidden;
+  position: relative;
+}
+
+/* 文本输入区域 */
+.main-textarea {
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--border-color);
+  outline: none;
+  font-family: "JetBrains Maple Mono", "JetBrains Mono", "Consolas",
+    "Courier New", monospace;
+  font-size: 20px;
+  color: var(--text-primary);
+  background: var(--surface-color);
+  padding: 20px 24px;
+  resize: none;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+  user-select: text;
+  -webkit-user-select: text;
+  transition: border-color 0.2s ease;
+}
+
+.main-textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+.main-textarea::placeholder {
+  color: var(--text-hint);
+  line-height: 2;
+  font-size: 20px;
+  opacity: 0.7;
+  font-weight: 400;
+}
+
+.main-textarea::selection {
+  background: var(--selection-bg);
+  color: var(--text-primary);
+}
+
+/* 滚动条样式 */
+.main-textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.main-textarea::-webkit-scrollbar-track {
+  background: var(--background-color);
+}
+
+.main-textarea::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+.main-textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--text-hint);
+}

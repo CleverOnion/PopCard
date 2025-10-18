@@ -1,0 +1,21 @@
+{
+  "name": "popcard",
+  "version": "1.0.0",
+  "description": "极简桌面卡片应用 - Tauri 版本",
+  "main": "index.html",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "keywords": [
+    "tauri",
+    "note",
+    "card"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.3.0"
+  }
+}
